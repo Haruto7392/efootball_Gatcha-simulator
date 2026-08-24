@@ -211,37 +211,46 @@ function createBox(type) {
 
   }
   /* BigTime + Epic 150 */
-  else if (type === "bigepic150") {
+  else if (type === "epic150") {
+
     maxBox = 150;
 
-    addPlayer(
-      "ラファエル ヴァラン",
-      "Epic",
-      "https://files.catbox.moe/1oqq1q.gif"
-    );
-    addPlayer(
-      "ヴァンサン コンパニ",
-      "Epic",
-      "https://files.catbox.moe/30z9th.gif"
-    );
-    addPlayer(
-      "メフディ ベナティア",
-      "Epic",
-      "https://files.catbox.moe/cuuy79.gif"
-    );
+       addPlayer(
+        "アレッサンドロ ネスタ",
+        "Epic",
+        "https://files.catbox.moe/op3c7o.gif");
+
+
+        addPlayer(
+        "ファビオ カンナヴァーロ",
+        "Epic",
+        "https://files.catbox.moe/51posq.gif");
+
+
+        addPlayer(
+        "パオロ マルディーニ",
+        "Epic",
+        "https://files.catbox.moe/xt4fjt.gif");
 
     bannerType = "Epic";
-    bannerTitle = "National Stars 2018";
+
+    bannerTitle = "Catenaccio";
+
     bannerImages = [
-      "https://files.catbox.moe/1oqq1q.gif",
-      "https://files.catbox.moe/30z9th.gif",
-      "https://files.catbox.moe/cuuy79.gif"
+
+      "https://files.catbox.moe/op3c7o.gif",
+
+      "https://files.catbox.moe/51posq.gif",
+
+      "https://files.catbox.moe/xt4fjt.gif"
+
     ];
 
     addHighlights(8);
+
     addStandards(139);
 
-  }
+}
   /* Epic + ShowTime 200 */
   else if (type === "epicshow200") {
     maxBox = 200;
@@ -686,6 +695,11 @@ function spendCoins(cost) {
 
 const newsData = [
 
+　{
+    date: "2026.08.24",
+    title: "✨ 新ガチャ「Catenaccio」追加！",
+    content: "Epic「アレッサンドロ ネスタ」が手に入る150BOXガチャを追加しました！ガチャ変更から選択できます。"
+  },   
 　{
     date: "2026.08.20",
     title: "✨ 新ガチャ「Nigeria」追加！",
