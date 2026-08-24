@@ -211,7 +211,7 @@ function createBox(type) {
 
   }
   /* BigTime + Epic 150 */
-  else if (type === "epic150") {
+  else if (type === "bigepic150") {
 
     maxBox = 150;
 
